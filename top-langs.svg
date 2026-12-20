@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="195" viewBox="0 0 360 195" role="img" aria-label="Most used languages">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F172A"/><stop offset="1" stop-color="#0B1120"/></linearGradient></defs><rect x="0.5" y="0.5" width="359" height="194" rx="12" fill="url(#bg)" stroke="#1E293B" stroke-width="1"/>
 <text x="22" y="32" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="16" font-weight="700" fill="#22C55E">Most Used Languages</text>
-<rect x="22.000" y="48" width="126.189" height="11" fill="#3178c6" rx="5"/>
-<rect x="148.189" y="48" width="97.990" height="11" fill="#e34c26"/>
-<rect x="246.179" y="48" width="41.353" height="11" fill="#3572A5"/>
-<rect x="287.532" y="48" width="23.180" height="11" fill="#f1e05a"/>
-<rect x="310.712" y="48" width="7.860" height="11" fill="#dea584"/>
+<rect x="22.000" y="48" width="126.194" height="11" fill="#3178c6" rx="5"/>
+<rect x="148.194" y="48" width="97.989" height="11" fill="#e34c26"/>
+<rect x="246.183" y="48" width="41.351" height="11" fill="#3572A5"/>
+<rect x="287.534" y="48" width="23.179" height="11" fill="#f1e05a"/>
+<rect x="310.713" y="48" width="7.860" height="11" fill="#dea584"/>
 <rect x="318.573" y="48" width="7.399" height="11" fill="#663399"/>
 <rect x="325.972" y="48" width="7.369" height="11" fill="#89e051"/>
 <rect x="333.341" y="48" width="4.659" height="11" fill="#00ADD8"/>
