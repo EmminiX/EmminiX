@@ -1,28 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="195" viewBox="0 0 360 195" role="img" aria-label="Most used languages">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F172A"/><stop offset="1" stop-color="#0B1120"/></linearGradient></defs><rect x="0.5" y="0.5" width="359" height="194" rx="12" fill="url(#bg)" stroke="#1E293B" stroke-width="1"/>
 <text x="22" y="32" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="16" font-weight="700" fill="#22C55E">Most Used Languages</text>
-<rect x="22.000" y="48" width="124.278" height="11" fill="#3178c6" rx="5"/>
-<rect x="146.278" y="48" width="96.507" height="11" fill="#e34c26"/>
-<rect x="242.785" y="48" width="40.754" height="11" fill="#3572A5"/>
-<rect x="283.540" y="48" width="22.941" height="11" fill="#f1e05a"/>
-<rect x="306.480" y="48" width="8.770" height="11" fill="#00ADD8"/>
-<rect x="315.250" y="48" width="7.741" height="11" fill="#dea584"/>
-<rect x="322.991" y="48" width="7.722" height="11" fill="#89e051"/>
-<rect x="330.713" y="48" width="7.287" height="11" fill="#663399"/>
-<circle cx="27" cy="82" r="5" fill="#3178c6"/>
-<text x="38" y="86" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12" fill="#94A3B8">TypeScript <tspan fill="#F8FAFC" font-weight="700">39.3%</tspan></text>
-<circle cx="201" cy="82" r="5" fill="#e34c26"/>
-<text x="212" y="86" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12" fill="#94A3B8">HTML <tspan fill="#F8FAFC" font-weight="700">30.5%</tspan></text>
+<rect x="22.000" y="48" width="221.776" height="11" fill="#e34c26" rx="5"/>
+<rect x="243.776" y="48" width="47.217" height="11" fill="#3178c6"/>
+<rect x="290.993" y="48" width="21.947" height="11" fill="#3572A5"/>
+<rect x="312.940" y="48" width="9.075" height="11" fill="#f1e05a"/>
+<rect x="322.016" y="48" width="6.559" height="11" fill="#89e051"/>
+<rect x="328.575" y="48" width="3.324" height="11" fill="#00ADD8"/>
+<rect x="331.898" y="48" width="3.168" height="11" fill="#663399"/>
+<rect x="335.066" y="48" width="2.934" height="11" fill="#dea584"/>
+<circle cx="27" cy="82" r="5" fill="#e34c26"/>
+<text x="38" y="86" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12" fill="#94A3B8">HTML <tspan fill="#F8FAFC" font-weight="700">70.2%</tspan></text>
+<circle cx="201" cy="82" r="5" fill="#3178c6"/>
+<text x="212" y="86" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12" fill="#94A3B8">TypeScript <tspan fill="#F8FAFC" font-weight="700">14.9%</tspan></text>
 <circle cx="27" cy="108" r="5" fill="#3572A5"/>
-<text x="38" y="112" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12" fill="#94A3B8">Python <tspan fill="#F8FAFC" font-weight="700">12.9%</tspan></text>
+<text x="38" y="112" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12" fill="#94A3B8">Python <tspan fill="#F8FAFC" font-weight="700">6.9%</tspan></text>
 <circle cx="201" cy="108" r="5" fill="#f1e05a"/>
-<text x="212" y="112" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12" fill="#94A3B8">JavaScript <tspan fill="#F8FAFC" font-weight="700">7.3%</tspan></text>
-<circle cx="27" cy="134" r="5" fill="#00ADD8"/>
-<text x="38" y="138" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12" fill="#94A3B8">Go <tspan fill="#F8FAFC" font-weight="700">2.8%</tspan></text>
-<circle cx="201" cy="134" r="5" fill="#dea584"/>
-<text x="212" y="138" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12" fill="#94A3B8">Rust <tspan fill="#F8FAFC" font-weight="700">2.4%</tspan></text>
-<circle cx="27" cy="160" r="5" fill="#89e051"/>
-<text x="38" y="164" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12" fill="#94A3B8">Shell <tspan fill="#F8FAFC" font-weight="700">2.4%</tspan></text>
-<circle cx="201" cy="160" r="5" fill="#663399"/>
-<text x="212" y="164" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12" fill="#94A3B8">CSS <tspan fill="#F8FAFC" font-weight="700">2.3%</tspan></text>
+<text x="212" y="112" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12" fill="#94A3B8">JavaScript <tspan fill="#F8FAFC" font-weight="700">2.9%</tspan></text>
+<circle cx="27" cy="134" r="5" fill="#89e051"/>
+<text x="38" y="138" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12" fill="#94A3B8">Shell <tspan fill="#F8FAFC" font-weight="700">2.1%</tspan></text>
+<circle cx="201" cy="134" r="5" fill="#00ADD8"/>
+<text x="212" y="138" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12" fill="#94A3B8">Go <tspan fill="#F8FAFC" font-weight="700">1.1%</tspan></text>
+<circle cx="27" cy="160" r="5" fill="#663399"/>
+<text x="38" y="164" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12" fill="#94A3B8">CSS <tspan fill="#F8FAFC" font-weight="700">1.0%</tspan></text>
+<circle cx="201" cy="160" r="5" fill="#dea584"/>
+<text x="212" y="164" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12" fill="#94A3B8">Rust <tspan fill="#F8FAFC" font-weight="700">0.9%</tspan></text>
 </svg>
